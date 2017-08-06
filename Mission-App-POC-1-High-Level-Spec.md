@@ -206,27 +206,28 @@ An onboarding process with a few help screens is shown every time the app launch
 
 Screens:
 
-  1. Welcome to the DAV mission planning app.
+	  1. Welcome to the DAV mission planning app.
 
-    With this app you can schedule package pickups via drones, robots, and other autonomous vehicles.
+	    With this app you can schedule package pickups via drones, robots, and other autonomous vehicles.
 
-  2. After this short intro you will see a map showing all the drones currently available for missions in your area.
+	  2. On our main screen you will see a map showing all the drones currently available for missions in your area.
 
-  3. Click the Order pickup button to order a drone to pickup a package and deliver it for you.
+	  3. Click the Order pickup button to order a drone to pickup a package and deliver it for you.
 
-  4. Pssst...
+	  4. Pssst...
 
-    Until our official launch, this app launches in simulation mode. In simulation mode there will always be a few simulated drones in your area available for missions. You can play around, order, track, and complete missions without creating a DAV user.
+	    Until our official launch, this app launches in simulation mode. In simulation mode there will always be a few simulated drones in your area available for missions. You can play around, order, track, and complete missions without creating a DAV user.
 
-    Simulation mode is a great way for you to get a feel for the app, but more importantly, it is an awesome tool for developers to start building on the DAV Network without needing to invest in any hardware. Every part of the DAV stack is built to support both a simulation/development environment and a live one.
+	    Simulation mode is a great way for you to get a feel for the app, but more importantly, it is an awesome tool for developers to start building on the DAV Network without needing to invest in any hardware. Every part of the DAV stack is built to support both a simulation/development environment and the live one.
 
-    You can switch to the live environment at any time from the settings screen.
+	    You can switch to the live environment at any time from the settings screen.
 
 ## Branding and design
 
 The branding should be:
 
-	**APP NAME** *Powered by DAV*.
+	**APP NAME**
+	*Powered by DAV*.
 
 All amounts are quoted not in $, but in DAV using the DAV logo next to the number.
 

@@ -12,21 +12,19 @@ The branding should be
 
 All amounts are quoted not in $, but in DAV using the DAV logo next to the number.
 
-Phrasing should be autonomous vehicles not drones.
-
-## High level overview
+## Typical flow through app
 
 1. User launches app.
-2. Onboarding process is shown. User sees or screens or closes it.
+2. Onboarding process is shown. User goes over every screen or closes it.
 3. Main screen is shown.
 4. User can click drones visible on the map to see their details (Drone details screen).
 5. User clicks button to order a package pick up mission.
 6. Order pick up screen shown.
 7. If user is not registered, a registration screen is shown. If they are, skip to next step.
-8. The map screen is shown again (without buttons), with the text "matching you with autonomous vehicles". As new bids from drones come in, show their location on the map. Once a confirmation from server is received show the bid selection screen.
+8. The map screen is shown again (without buttons), with the text "matching you with autonomous vehicles". As new bids from drones come in, show their location on the map. Once a confirmation from server is received show the bid selection screen. Make it clear to the user that something is happening in the background while waiting for bids to come in.
 9. Bid selection screen is shown where user can choose a drone to complete the mission. User picks a drone.
 10. Contract signing screen is shown.
-11. Map is shown (without buttons) where the status of the mission is shown.
+11. Main screen during mission screen is shown. The user can follow the status of the mission here.
 12. Drone flies to pickup location, lands, and signals to app that it is ready to pick up.
 13. Drone awaiting pickup screen is shown. Once user has loaded the cargo to the drone, they click a button in this screen to confirm.
 14. Drone takes off, flies to dropoff location, and lands.
@@ -154,9 +152,9 @@ Show text:
 
 Show photos/video taken by drone before landing and from ground.
 
-Button:
+Once the drone signals that the package was loaded/compartment is closed/ready to lift off, activate the following button:
 
-* Package is loaded. Drone can take off.
+[Confirm package loaded and secure - take off immediately]
 
 Show confirmation message when clicked:
 

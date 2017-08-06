@@ -26,9 +26,9 @@ All amounts are quoted not in $, but in DAV using the DAV logo next to the numbe
 10. Contract signing screen is shown.
 11. Main screen during mission screen is shown. The user can follow the status of the mission here.
 12. Drone flies to pickup location, lands, and signals to app that it is ready to pick up.
-13. Drone awaiting pickup screen is shown. Once user has loaded the cargo to the drone, they click a button in this screen to confirm.
+13. Drone awaiting pickup screen is shown. Once user has loaded the cargo to the drone and the drone signalled that it can take off, the user can click a button in this screen to confirm.
 14. Drone takes off, flies to dropoff location, and lands.
-15. A delivery complete screen is shown to the user.
+15. Once drone signals that delivery was complete, a delivery complete screen is shown to the user.
 16. Once user clicks confirm, the smart contract between them is resolved and mission summary screen is shown.
 17. User goes back to main screen.
 
@@ -36,9 +36,7 @@ All amounts are quoted not in $, but in DAV using the DAV logo next to the numbe
 
 ### Main Screen
 
-Main screen shows a map.
-
-Maps shows an area of 2 kilometers around the user's current location. If permission for location was not granted yet, show downtown NYC by default and include a prominent button to center map on user's current location (activating request permission screen).
+Main screen shows a map showing an area of 2 kilometers around the user's current location. If permission for location was not granted yet, show downtown NYC by default and include a prominent button to center map on user's current location (activating request permission screen).
 
 All known drones will be shown on the map (see details per environment below). Clicking a drone will show Drone details view (separate screen or on top of map).
 
@@ -48,23 +46,25 @@ Buttons:
 * Open user profile / settings
 * Order pacakage pick up
 
-#### Simulation Environment
+##### Simulation Environment
 
 When in simulation environment, the app will receive a list of all nearby simulated drones, and show them on the map.
 
-#### Live Environment
+##### Live Environment
 
 When in live environment, the app will only get details of drones currently engaged in a mission with the user or that have responded with a bid to a pickup request. This means no drones are shown when the user initially launches the app.
 
-#### Main screen during mission
+Show text saying: x drones available in viewable area.
+
+### Main screen during mission
 
 During missions, the map is shown with only the drone currently engaged in the mission shown on it.
 
-A line shows the path it flew. Indicators show current state (flying to pickup, flying to dropoff, etc.), estimated time to pickup or delivery.
+A line shows the path it flew since mission started (before pickup). Indicators show current state (flying to pickup, flying to dropoff, etc.), estimated time to pickup or delivery.
 
 A button can be clicked to show images sent from the drone (drone takes a photo every few seconds during missions), or video (video is taken during landings at pickup or delivery). The button can perhaps be a thumbnail of the photo (similar to street view button in Google Maps).
 
-Before pickup a button to cancel mission is shown. Clicking it will show a screen informing user they will be charged X for shipment so far.
+Before drone pickups up package, a button to cancel mission is shown. Clicking it will show a dialog informing the user they will be charged X for shipment so far.
 
 ### Order Pick Up screen
 
@@ -76,26 +76,26 @@ Before pickup a button to cancel mission is shown. Clicking it will show a scree
 
 ### Registration screen
 
-#### In live environment:
+##### In live environment:
 
 Text:
 
-	All contracts on the DAV network are secured using smart contracts signed between DAV users like yourself, and DAV service providers (drones, autonomous vehicles, charging stations, etc.)
+	All contracts on the DAV Network are secured using smart contracts signed between DAV users like yourself, and DAV service providers (drones, autonomous vehicles, charging stations, etc.)
 
 	To get started, create your DAV ID, or associate your existing DAV ID with the app.
 
 Buttons:
 
-* Create new DAV ID and wallet
+* Create a new DAV ID
 * Import existing DAV ID
 
-#### In simulation environment:
+##### In simulation environment:
 
 Text:
 
-	All contracts on the DAV network are secured using smart contracts signed between DAV users like yourself, and DAV service providers (drones, autonomous vehicles, charging stations, etc.)
+	All contracts on the DAV Network are secured using smart contracts signed between DAV users like yourself, and DAV service providers (drones, autonomous vehicles, charging stations, etc.)
 
-	You are currently in a simulated environment, and can skip the DAV user creation process.
+	You are currently in a simulated environment, and can skip the DAV ID creation process.
 
 Buttons:
 
@@ -105,15 +105,15 @@ Buttons:
 
 Once a list of bids has been received, show it as a list.
 
-The first item in the list will be highlighted as the best choice, and the rest will be just below.
+Show sorting controls to sort bids by:
 
-Controls to sort bids by:
-
-* optimal (default: a mix of speed, cost and reputation)
+* optimal (default. A mix of speed, cost and reputation)
 * fastest pickup
 * fastest delivery
-* highest reputation
+* best reputation
 * cost
+
+In optimal sorting mode, the first item in the list will be highlighted as the best choice, and the rest will be just below.
 
 Each list item is one drone:
 
@@ -122,7 +122,7 @@ Each list item is one drone:
 * reputation score
 * estimated pickup time (e.g "1 minute from now" if user chose immediate pickup, or absolute time if future pickup)
 * estimated drop off time (absolute time like 10:23 pm)
-* cost for delivery
+* cost for delivery (e.g 20 DAV)
 
 Each bid can be clicked to show more details, or to accept the bid (Could be two separate buttons, or it could be one button to start mission, and clicking the drone itself shows details screen).
 
@@ -130,7 +130,7 @@ Each bid can be clicked to show more details, or to accept the bid (Could be two
 
 Non-interactive screen showing text:
 
-	Transferring DAV to secure smart contract.
+	Initiating DAV transaction.
 	Signing secure smart contract between:
 	[CURRENT DAV USER ID]
 	and
@@ -152,7 +152,7 @@ Show text:
 
 Show photos/video taken by drone before landing and from ground.
 
-Once the drone signals that the package was loaded/compartment is closed/ready to lift off, activate the following button:
+Once the drone signals that the it is ready to lift off (package was loaded/compartment is closed), activate the following button:
 
 [Confirm package loaded and secure - take off immediately]
 
@@ -166,7 +166,7 @@ Show confirmation message when clicked:
 
 ### Delivery complete screen
 
-This screen is shown once a drone has delivered the package, and confirmed that the package was taken.
+This screen is shown once a drone has delivered the package, and confirmed that the package was unloaded.
 
 Show text:
 
@@ -194,7 +194,7 @@ Button to close and go back to main screen.
 ### User Profile / Settings screen
 
 * Current user's icon or generic user icon if not registered.
-* User's DAV ID or button to open registration screen.
+* Show current User's DAV ID or a button to open registration screen.
 * Toggle switch to change between simulation and live environments.
 * Help button below or next to toggle switch will show the same onboarding screen that explains the simulation environment.
 * See past missions. Disabled button for now.

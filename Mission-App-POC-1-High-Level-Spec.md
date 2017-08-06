@@ -4,14 +4,6 @@ The app allows users to order drones to come to their location, pick up a packag
 
 The app launches by default in Simulation environment. A switch in settings screen allows switching to Live Environment.
 
-## Branding and design
-
-The branding should be
-
-**APP NAME** *Powered by DAV*.
-
-All amounts are quoted not in $, but in DAV using the DAV logo next to the number.
-
 ## Typical flow through app
 
 1. User launches app.
@@ -230,3 +222,14 @@ Screens:
 
     You can switch to the live environment at any time from the settings screen.
 
+## Branding and design
+
+The branding should be:
+
+	**APP NAME** *Powered by DAV*.
+
+All amounts are quoted not in $, but in DAV using the DAV logo next to the number.
+
+Sample DAV ID (for user and vehicle):
+
+![](http://i.imgur.com/kPn6imz.png)

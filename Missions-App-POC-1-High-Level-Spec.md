@@ -197,8 +197,8 @@ Button to close and go back to main screen.
 * Drone type.
 * Optional drone nickname
 * Reputation
-* Number of missions completed
-* Date of last mission completed
+* Number of missions completed successfully
+* Number of missions completed in the past 7 days
 
 ### Onboarding process
 

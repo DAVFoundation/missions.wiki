@@ -226,8 +226,8 @@ Screens:
 
 The branding should be:
 
-	**APP NAME**
-	*Powered by DAV*.
+	**Missions**
+	*by DAV*
 
 All amounts are quoted not in $, but in DAV using the DAV logo next to the number.
 

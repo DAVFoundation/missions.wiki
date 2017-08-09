@@ -105,19 +105,19 @@ Once a list of bids has been received, show it as a list.
 
 Show sorting controls to sort bids by:
 
-* optimal (default. A mix of speed, cost and reputation)
+* optimal (default. A mix of speed, cost and rating)
 * fastest pickup
 * fastest delivery
-* best reputation
+* best rating
 * cost
 
 In optimal sorting mode, the first item in the list will be highlighted as the best choice, and the rest will be just below.
 
-Each list item is one drone:
+Each list item is one drone and includes:
 
 * Icon
 * type of drone
-* reputation score
+* rating
 * estimated pickup time (e.g "1 minute from now" if user chose immediate pickup, or absolute time if future pickup)
 * estimated drop off time (absolute time like 10:23 pm)
 * cost for delivery (e.g 20 DAV)
@@ -203,7 +203,7 @@ Button to close and go back to main screen.
 * Drone icon.
 * Drone type.
 * Optional drone nickname
-* Reputation
+* Rating
 * Number of missions completed successfully
 * Number of missions completed in the past 7 days
 

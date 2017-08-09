@@ -174,6 +174,7 @@ Show text:
 
 Show photos/video taken by drone before landing and from ground.
 
+The difference between this screen and the mission summary screen is that at this point the contract has not resolved yet, and the transaction wasn't completed. By clicking this button, the user is adding their signature to the contract and advancing to the mission summary screen.
 
 ### Mission summary screen
 

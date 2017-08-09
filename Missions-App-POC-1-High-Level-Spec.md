@@ -13,7 +13,7 @@ The app launches by default in Simulation environment. A switch in settings scre
 5. User clicks button to order a package pick up mission.
 6. Order pick up screen shown.
 7. If user is not registered, a registration screen is shown. If they are, skip to next step.
-8. The map screen is shown again (without buttons), with the text "matching you with autonomous vehicles". As new bids from drones come in, show their location on the map. Once a confirmation from server is received show the bid selection screen. Make it clear to the user that something is happening in the background while waiting for bids to come in.
+8. Show Matching with drones screen. Advances automatically to next step.
 9. Bid selection screen is shown where user can choose a drone to complete the mission. User picks a drone.
 10. Contract signing screen is shown.
 11. Main screen during mission screen is shown. The user can follow the status of the mission here.
@@ -87,11 +87,17 @@ Text:
 
 	All contracts on the DAV Network are secured using smart contracts signed between DAV users like yourself, and DAV service providers (drones, autonomous vehicles, charging stations, etc.)
 
-	You are currently in a simulated environment, and can skip the DAV ID creation process.
+	You are currently in a simulated environment and can skip the DAV ID creation process.
 
 Buttons:
 
 * Skip user registration
+
+### Matching with Drones screen
+
+After a user requests a drone, the map screen is shown again (without buttons), with the text "matching you with autonomous vehicles". As new bids from drones come in, show their location on the map. Once a confirmation from the server is received show the bid selection screen. Make it clear to the user that something is happening in the background while waiting for bids to come in.
+
+Include a small button to cancel the search.
 
 ### Bid selection screen
 

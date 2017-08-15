@@ -200,8 +200,9 @@ Button to close and go back to main screen.
 
 ### Drone details screen
 
-* Drone icon.
-* Drone type.
+* Drone icon
+* Drone type
+* Drone DAV ID
 * Optional drone nickname
 * Rating
 * Number of missions completed successfully
